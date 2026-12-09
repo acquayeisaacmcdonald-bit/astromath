@@ -4,8 +4,7 @@
 const {sfx,getBest,setBest,shuffle,pick}=AM;
 const $=id=>document.getElementById(id);
 const qEl=$('question'),opts=$('opts'),levelSel=$('level'),modeSel=$('mode'),scoreEl=$('score'),roundEl=$('round'),bestEl=$('best'),msg=$('msg'),newBtn=$('newBtn');
-const ALL=[['Ghana','Accra',1],['Nigeria','Abuja',1],['Kenya','Nairobi',1],['Egypt','Cairo',1],['Ethiopia','Addis Ababa',1],['Tanzania','Dodoma',1],['Uganda','Kampala',1],['Senegal','Dakar',1],['Morocco','Rabat',1],['Mali','Bamako',1],['Togo','Lomé',1],['Cameroon','Yaoundé',1],
-['Algeria','Algiers',0],['Tunisia','Tunis',0],['Libya','Tripoli',0],['Sudan','Khartoum',0],['Niger','Niamey',0],['Burkina Faso','Ouagadougou',0],['Chad',"N'Djamena",0],['DR Congo','Kinshasa',0],['Angola','Luanda',0],['Zambia','Lusaka',0],['Zimbabwe','Harare',0],['Mozambique','Maputo',0],['Namibia','Windhoek',0],['Botswana','Gaborone',0],['Madagascar','Antananarivo',0],['Rwanda','Kigali',0],['Liberia','Monrovia',0],['Sierra Leone','Freetown',0],['Gambia','Banjul',0],['Guinea','Conakry',0],['Mauritania','Nouakchott',0],['Somalia','Mogadishu',0],['Gabon','Libreville',0],['Malawi','Lilongwe',0],['Eritrea','Asmara',0]];
+const ALL=AM.AFRICA;   // data lives in js/data.js
 const ROUNDS=10;
 let round=0,score=0,qs=[],answered=false;
 

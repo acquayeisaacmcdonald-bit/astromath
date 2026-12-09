@@ -6,11 +6,7 @@ const $=id=>document.getElementById(id);
 const pool=$('pool'),answer=$('answer'),levelSel=$('level'),clueEl=$('clue'),scoreEl=$('score'),roundEl=$('round'),bestEl=$('best'),msg=$('msg'),
   hintBtn=$('hintBtn'),undoBtn=$('undoBtn'),newBtn=$('newBtn');
 const ROUNDS=8;
-const WORDS={
-  a:[['cat','A pet that purrs'],['sun','It shines in the day'],['fish','It swims in water'],['tree','It has leaves and a trunk'],['book','You read it'],['milk','A white drink'],['frog','It hops and says ribbit'],['star','It twinkles at night'],['moon','It glows in the night sky'],['rain','Water falling from clouds'],['bird','It can fly and sing'],['cake','Eaten on a birthday'],['hand','Has five fingers'],['boat','Floats on water'],['bread','Made from flour']],
-  b:[['planet','Earth is one'],['school','Where you learn'],['garden','Flowers and vegetables grow here'],['window','You look through it'],['yellow','The colour of a banana'],['animal','A living creature'],['family','Mum, dad and children'],['number','Used for counting'],['orange','A fruit and a colour'],['pencil','You write with it'],['bridge','Crosses a river'],['market','Where people buy and sell'],['teacher','Helps you learn in class'],['rabbit','A fluffy animal with long ears']],
-  c:[['library','A place full of books'],['elephant','The largest land animal'],['triangle','A shape with three sides'],['mountain','A very high hill'],['calendar','Shows days and months'],['notebook','You write notes in it'],['adventure','An exciting journey'],['discovery','Finding something new'],['important','Matters a lot'],['language','English is one'],['continent','Africa is one'],['scientist','Does experiments'],['hospital','Where doctors work'],['computer','You type on it']]
-};
+const WORDS=AM.WORDS;   // data lives in js/data.js
 let round=0,score=0,cur=null,tiles=[],chosen=[],hinted=false,busy=false,order=[];
 
 function showBest(){const b=getBest('am_words_'+levelSel.value);bestEl.textContent=b||'-'}

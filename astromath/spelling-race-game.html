@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spelling Race Game | Free Typing and Spelling Game for Kids</title>
+<meta name="description" content="Play Spelling Race, a free racing game for kids. Type the words correctly to speed your car ahead. Builds spelling and typing skills for grades 1 to 6.">
+<link rel="canonical" href="https://astromath.isaac-apptest1.workers.dev/spelling-race-game.html">
+<meta property="og:title" content="Spelling Race Game | Free Typing and Spelling Game for Kids">
+<meta property="og:description" content="Play Spelling Race, a free racing game for kids. Type the words correctly to speed your car ahead. Builds spelling and typing skills for grades 1 to 6.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astromath.isaac-apptest1.workers.dev/spelling-race-game.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mode="word">
+<header class="site"><strong>AstroMath</strong><nav><a href="index.html">Home</a><a href="index.html#games">All games</a></nav></header>
+<main>
+  <h1>Spelling Race: Type to Speed Up</h1>
+
+  <!-- AD SLOT: TOP LEADERBOARD (728x90). Fixed height prevents layout shift. Paste ad tag inside. -->
+  <div class="ad-slot ad-top" id="ad-top" aria-label="Advertisement">Ad 728x90</div>
+
+  <div class="game-wrap">
+    <div class="controls"><label for="level">Level:</label><select id="level"><option value="a">Grades 1-2: short words</option><option value="b" selected>Grades 3-4: longer words</option><option value="c">Grades 5+: challenge words</option></select><button class="btn small" id="startBtn" type="button">Start Race</button></div>
+    <div class="stats"><span>Time: <span id="time">0s</span></span><span>Best win: <span id="best">-</span></span></div>
+    <canvas id="track" aria-label="Race track with three cars"></canvas>
+    <div class="panel racepanel">
+      <p class="question" id="question">Press Start Race to begin.</p>
+      <div class="opts" id="opts"></div>
+      <div class="typebox" id="typeBox" hidden><input id="typeIn" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Type the word here"></div>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </div>
+    <p class="hint">Type the word shown. When it is right, your car speeds ahead.</p>
+  </div>
+
+  <!-- AD SLOT: BOTTOM BANNER (728x90), below the game. -->
+  <div class="ad-slot ad-bottom" id="ad-bottom" aria-label="Advertisement">Ad 728x90</div>
+
+  <article class="content">
+    <h2>How to Play</h2>
+    <p>Race against two computer cars. A word appears with a short clue, and you type it into the box. As soon as you spell it correctly, your car speeds ahead and a new word appears. If the box turns pink, a letter is wrong, so use Backspace and fix it. Ten correct words take you to the finish line, and your best winning time is saved for each level.</p>
+    <h2>Literacy Skills Practiced</h2>
+    <p>Spelling Race combines spelling, vocabulary and keyboard practice. Children read a word and its clue, then type it from sight, which builds accurate spelling and finger placement at the same time. The three levels range from short everyday words to longer words for upper primary readers.</p>
+    <h2>Tips for Parents and Teachers</h2>
+    <p>Encourage children to look at the whole word before typing and to type steadily rather than rushing. Afterwards, ask them to write two of the words in sentences. In a computer lab, the game gives typing practice that feels like play. Teachers can set a goal such as beating a previous best time instead of racing classmates.</p>
+<h2>More free games</h2><div class="more"><a href="memory-match-game.html"><span class="tag">Grades 3-5</span> Times Table Memory Match<small>Pair each fact with its answer</small></a><a href="word-scramble-game.html"><span class="tag">Grades 1-6</span> Word Scramble<small>Rebuild the jumbled word</small></a><a href="cedi-shop-game.html"><span class="tag">Grades 2-6</span> Cedi Shop Change Game<small>Give the right change in cedis</small></a><a href="africa-capitals-quiz.html"><span class="tag">Grades 3+</span> Africa Capitals Quiz<small>Learn the capital cities</small></a><a href="multiplication-game.html"><span class="tag">Grades 1-6</span> Multiplication Blaster<small>Shoot the asteroid with the right answer</small></a><a href="number-catcher-game.html"><span class="tag">Grades 1-6</span> Number Catcher<small>Catch only the numbers that fit the rule</small></a></div><p><a href="index.html#games">See all games</a></p>
+  </article>
+</main>
+<footer>&copy; AstroMath. <a href="index.html" style="color:#6fd3ff">Back to all free math games</a></footer>
+<script src="js/common.js"></script>
+<script src="js/data.js"></script>
+<script src="js/race.js"></script>
+</body>
+</html>

@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://astromath.isaac-apptest1.workers.dev/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://astromath.isaac-apptest1.workers.dev/multiplication-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://astromath.isaac-apptest1.workers.dev/number-catcher-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://astromath.isaac-apptest1.workers.dev/mole-math-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://astromath.isaac-apptest1.workers.dev/balloon-pop-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://astromath.isaac-apptest1.workers.dev/math-race-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://astromath.isaac-apptest1.workers.dev/capitals-race-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://astromath.isaac-apptest1.workers.dev/spelling-race-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://astromath.isaac-apptest1.workers.dev/memory-match-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://astromath.isaac-apptest1.workers.dev/word-scramble-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://astromath.isaac-apptest1.workers.dev/cedi-shop-game.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>

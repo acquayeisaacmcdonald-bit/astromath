@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Math Race Game | Free Racing Game for Kids to Practice Math</title>
+<meta name="description" content="Play Math Race, a free racing game for kids. Answer addition and multiplication questions to speed your car past the computer racers. Grades 1 to 6.">
+<link rel="canonical" href="https://astromath.isaac-apptest1.workers.dev/math-race-game.html">
+<meta property="og:title" content="Math Race Game | Free Racing Game for Kids to Practice Math">
+<meta property="og:description" content="Play Math Race, a free racing game for kids. Answer addition and multiplication questions to speed your car past the computer racers. Grades 1 to 6.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astromath.isaac-apptest1.workers.dev/math-race-game.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-mode="math">
+<header class="site"><strong>AstroMath</strong><nav><a href="index.html">Home</a><a href="index.html#games">All games</a></nav></header>
+<main>
+  <h1>Math Race: Answer to Speed Up</h1>
+
+  <!-- AD SLOT: TOP LEADERBOARD (728x90). Fixed height prevents layout shift. Paste ad tag inside. -->
+  <div class="ad-slot ad-top" id="ad-top" aria-label="Advertisement">Ad 728x90</div>
+
+  <div class="game-wrap">
+    <div class="controls"><label for="level">Level:</label><select id="level"><option value="12">Grades 1-2: Addition</option><option value="34" selected>Grades 3-4: Multiplication</option><option value="5">Grades 5+: Mixed</option></select><button class="btn small" id="startBtn" type="button">Start Race</button></div>
+    <div class="stats"><span>Time: <span id="time">0s</span></span><span>Best win: <span id="best">-</span></span></div>
+    <canvas id="track" aria-label="Race track with three cars"></canvas>
+    <div class="panel racepanel">
+      <p class="question" id="question">Press Start Race to begin.</p>
+      <div class="opts" id="opts"></div>
+      <div class="typebox" id="typeBox" hidden><input id="typeIn" type="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="Type the word here"></div>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </div>
+    <p class="hint">Tap an answer or press 1, 2 or 3. Right answers speed you up, wrong answers slow you down.</p>
+  </div>
+
+  <!-- AD SLOT: BOTTOM BANNER (728x90), below the game. -->
+  <div class="ad-slot ad-bottom" id="ad-bottom" aria-label="Advertisement">Ad 728x90</div>
+
+  <article class="content">
+    <h2>How to Play</h2>
+    <p>You race against two computer cars, Zippy and Turbo. After the countdown, a math question appears below the track. Pick the right answer to move your car forward. Ten correct answers take you to the finish line. A wrong answer slows you down a little, so accuracy matters as much as speed. Beat both rivals to win, and your fastest winning time is saved for each level.</p>
+    <h2>Math Skills Practiced</h2>
+    <p>Math Race builds fast, accurate recall. Grades 1 and 2 practise addition facts, grades 3 and 4 practise multiplication tables, and grade 5 and above mix multiplication, two-digit addition and subtraction. The time pressure helps children move from counting out answers to knowing them.</p>
+    <h2>Tips for Parents and Teachers</h2>
+    <p>Start on a level that feels comfortable and aim to win before you move up. Keyboard players can press 1, 2 or 3 to choose an answer, which is quicker than the mouse. In class, run it as a friendly challenge and have students compete to beat their own best time rather than each other.</p>
+<h2>More free games</h2><div class="more"><a href="capitals-race-game.html"><span class="tag">Grades 3+</span> Africa Capitals Race<small>Race by naming capital cities</small></a><a href="spelling-race-game.html"><span class="tag">Grades 1-6</span> Spelling Race<small>Type the words to speed ahead</small></a><a href="memory-match-game.html"><span class="tag">Grades 3-5</span> Times Table Memory Match<small>Pair each fact with its answer</small></a><a href="word-scramble-game.html"><span class="tag">Grades 1-6</span> Word Scramble<small>Rebuild the jumbled word</small></a><a href="cedi-shop-game.html"><span class="tag">Grades 2-6</span> Cedi Shop Change Game<small>Give the right change in cedis</small></a><a href="africa-capitals-quiz.html"><span class="tag">Grades 3+</span> Africa Capitals Quiz<small>Learn the capital cities</small></a></div><p><a href="index.html#games">See all games</a></p>
+  </article>
+</main>
+<footer>&copy; AstroMath. <a href="index.html" style="color:#6fd3ff">Back to all free math games</a></footer>
+<script src="js/common.js"></script>
+<script src="js/data.js"></script>
+<script src="js/race.js"></script>
+</body>
+</html>
