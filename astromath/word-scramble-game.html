@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word Scramble Game for Kids | Free Spelling Practice</title>
+<meta name="description" content="Play a free word scramble game for kids. Unjumble letters to build spelling words for grades 1 to 6, with clues and hints. Works on phones and Chromebooks.">
+<link rel="canonical" href="https://astromath.isaac-apptest1.workers.dev/word-scramble-game.html">
+<meta property="og:title" content="Word Scramble Game for Kids | Free Spelling Practice">
+<meta property="og:description" content="Play a free word scramble game for kids. Unjumble letters to build spelling words for grades 1 to 6, with clues and hints. Works on phones and Chromebooks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astromath.isaac-apptest1.workers.dev/word-scramble-game.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><strong>AstroMath</strong><nav><a href="index.html">Home</a><a href="index.html#games">All games</a></nav></header>
+<main>
+  <h1>Word Scramble: Spelling Game</h1>
+
+  <!-- AD SLOT: TOP LEADERBOARD (728x90). Fixed height prevents layout shift. Paste ad tag inside. -->
+  <div class="ad-slot ad-top" id="ad-top" aria-label="Advertisement">Ad 728x90</div>
+
+  <div class="game-wrap">
+    <div class="controls"><label for="level">Level:</label>
+      <select id="level"><option value="a">Grades 1-2: short words</option><option value="b" selected>Grades 3-4: longer words</option><option value="c">Grades 5+: challenge words</option></select>
+      <button class="btn small" id="newBtn" type="button">New Game</button></div>
+    <div class="stats"><span>Word: <span id="round">1 / 8</span></span><span>Score: <span id="score">0</span></span><span>Best: <span id="best">-</span></span></div>
+    <div class="panel">
+      <p class="clue" id="clue"></p>
+      <div class="tiles" id="answer" aria-label="Your answer"></div>
+      <div class="tiles" id="pool" aria-label="Available letters"></div>
+      <div class="actions"><button class="btn small alt" id="undoBtn" type="button">Undo</button><button class="btn small alt" id="hintBtn" type="button">Hint</button></div>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </div>
+    <p class="hint">Tap the letters, or type them on your keyboard. Backspace takes a letter back.</p>
+  </div>
+
+  <!-- AD SLOT: BOTTOM BANNER (728x90), below the game. -->
+  <div class="ad-slot ad-bottom" id="ad-bottom" aria-label="Advertisement">Ad 728x90</div>
+
+  <article class="content">
+    <h2>How to Play</h2>
+    <p>Each round shows a clue and a set of jumbled letters. Tap the letters in the right order, or type them on a keyboard, to spell the hidden word. If you get stuck, press Hint to see the first letter, although the round is then worth five points instead of ten. There are eight words in each game, and your best score is saved on your device.</p>
+    <h2>Literacy Skills Practiced</h2>
+    <p>Word Scramble builds spelling, vocabulary and pattern recognition. Children learn to notice common letter groups, such as th, sh and ing, and the clues connect each word to its meaning, which helps it stay in memory. The three levels cover short everyday words, classroom and community words, and longer words that suit upper primary readers.</p>
+    <h2>Tips for Parents and Teachers</h2>
+    <p>Ask your child to read the clue aloud and guess before touching any letters. Afterwards, have them write the word on paper and use it in a sentence. In class, run it as a spelling warm-up or a team race where groups solve a round together. Teachers can ask learners to note down every word they found hard and revisit them at the end of the week.</p>
+<h2>More free games</h2><div class="more"><a href="multiplication-game.html"><span class="tag">Grades 1-6</span> Multiplication Blaster<small>Shoot the asteroid with the right answer</small></a><a href="memory-match-game.html"><span class="tag">Grades 3-5</span> Times Table Memory Match<small>Pair each fact with its answer</small></a><a href="cedi-shop-game.html"><span class="tag">Grades 2-6</span> Cedi Shop Change Game<small>Give the right change in cedis</small></a><a href="africa-capitals-quiz.html"><span class="tag">Grades 3+</span> Africa Capitals Quiz<small>Learn the capital cities</small></a></div>
+  </article>
+</main>
+<footer>&copy; AstroMath. <a href="index.html" style="color:#6fd3ff">Back to all free math games</a></footer>
+<script src="js/common.js"></script>
+<script src="js/words.js"></script>
+</body>
+</html>

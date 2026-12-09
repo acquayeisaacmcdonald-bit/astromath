@@ -29,3 +29,47 @@ select{font-size:1rem;padding:8px 12px;border-radius:10px;border:2px solid var(-
 .content h2{margin-top:1.6em}
 footer{background:var(--space);color:#cfcaf5;text-align:center;padding:20px;font-size:.9rem}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- Shared pieces for the extra games ---------- */
+.stats{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:8px 0;font-weight:bold}
+.panel{background:#fff;border:4px solid var(--space);border-radius:16px;padding:18px;min-height:340px}
+.panel .msg{min-height:1.6em;text-align:center;font-weight:bold;margin:10px 0 0}
+.btn.small{font-size:.95rem;padding:8px 18px}
+.btn.alt{background:var(--sky)}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:24px 0}
+.more a{display:block;background:#fff;border:3px solid var(--space);border-radius:14px;padding:12px;text-decoration:none;color:var(--ink);font-weight:bold}
+.more a small{display:block;font-weight:normal;color:#55507f}
+.more a:hover,.more a:focus-visible{border-color:var(--pink)}
+.tag{display:inline-block;background:var(--lime);border-radius:20px;padding:2px 10px;font-size:.8rem;font-weight:bold}
+/* memory */
+.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.mcard{aspect-ratio:1/1;font-size:clamp(1.1rem,4vw,1.9rem);font-weight:bold;border:3px solid var(--space);border-radius:14px;background:var(--sky);color:var(--ink);cursor:pointer}
+.mcard.up{background:var(--sun)}
+.mcard.done{background:var(--lime);cursor:default}
+/* word scramble */
+.clue{text-align:center;font-size:1.15rem;margin:0 0 14px}
+.tiles{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.tile{width:52px;height:56px;font-size:1.6rem;font-weight:bold;border:3px solid var(--space);border-radius:12px;background:var(--sun);color:var(--ink);cursor:pointer}
+.tile:disabled{opacity:.25;cursor:default}
+.tile.slot{background:#fff}
+.tile.slot:disabled{opacity:1;background:#ebe8fa}
+/* cedi shop */
+.bill{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px}
+.bill div{background:#ebe8fa;border-radius:12px;padding:10px;text-align:center}
+.bill b{display:block;font-size:1.4rem}
+.tray{min-height:56px;border:3px dashed var(--space);border-radius:12px;padding:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{border:2px solid var(--space);border-radius:20px;background:var(--lime);padding:6px 12px;font-weight:bold;cursor:pointer}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px;margin:12px 0}
+.coin{padding:12px 4px;border:3px solid var(--space);border-radius:12px;background:var(--sun);font-weight:bold;font-size:1rem;cursor:pointer}
+.coin.note{background:var(--sky)}
+.total{text-align:center;font-size:1.2rem;margin:8px 0}
+/* quiz */
+.question{text-align:center;font-size:clamp(1.2rem,3.5vw,1.7rem);font-weight:bold;margin:8px 0 16px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.opt{padding:14px;border:3px solid var(--space);border-radius:12px;background:#fff;font-size:1.1rem;font-weight:bold;cursor:pointer}
+.opt:hover{background:var(--sky)}
+.opt.right{background:var(--lime)}
+.opt.wrong{background:var(--pink)}
+.mcard:focus-visible,.tile:focus-visible,.coin:focus-visible,.chip:focus-visible,.opt:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+@media (max-width:480px){.tile{width:42px;height:48px;font-size:1.3rem}.memory-grid{gap:6px}}

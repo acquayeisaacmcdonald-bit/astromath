@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://astromath.pages.dev/sitemap.xml
+Sitemap: https://astromath.isaac-apptest1.workers.dev/sitemap.xml

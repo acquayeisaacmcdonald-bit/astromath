@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cedi Shop Game | Free Money and Making Change Game for Kids</title>
+<meta name="description" content="Play a free money game for kids in Ghana cedis and pesewas. Serve customers and give the correct change. Practice addition, subtraction and decimals.">
+<link rel="canonical" href="https://astromath.isaac-apptest1.workers.dev/cedi-shop-game.html">
+<meta property="og:title" content="Cedi Shop Game | Free Money and Making Change Game for Kids">
+<meta property="og:description" content="Play a free money game for kids in Ghana cedis and pesewas. Serve customers and give the correct change. Practice addition, subtraction and decimals.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://astromath.isaac-apptest1.workers.dev/cedi-shop-game.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><strong>AstroMath</strong><nav><a href="index.html">Home</a><a href="index.html#games">All games</a></nav></header>
+<main>
+  <h1>Cedi Shop: Make the Change</h1>
+
+  <!-- AD SLOT: TOP LEADERBOARD (728x90). Fixed height prevents layout shift. Paste ad tag inside. -->
+  <div class="ad-slot ad-top" id="ad-top" aria-label="Advertisement">Ad 728x90</div>
+
+  <div class="game-wrap">
+    <div class="controls"><label for="level">Level:</label>
+      <select id="level"><option value="easy">Easy: whole cedis</option><option value="med" selected>Medium: 50 pesewas</option><option value="hard">Hard: any 10 pesewas</option></select>
+      <button class="btn small" id="newBtn" type="button">New Game</button></div>
+    <div class="stats"><span>Customer: <span id="round">1 / 8</span></span><span>Score: <span id="score">0</span></span><span>Best: <span id="best">-</span></span></div>
+    <div class="panel">
+      <div class="bill"><div>Item<b id="item"></b></div><div>Price<b id="price"></b></div><div>Customer pays<b id="paid"></b></div><div>Change due<b id="due">?</b></div></div>
+      <p class="hint">Tap coins and notes to build the change. Tap a piece in the tray to remove it.</p>
+      <div class="tray" id="tray" aria-live="polite"></div>
+      <p class="total">Change given: <b id="total">GH₵0</b></p>
+      <div class="keys" id="keys"></div>
+      <div class="actions"><button class="btn small" id="giveBtn" type="button">Give change</button><button class="btn small alt" id="clearBtn" type="button">Clear tray</button></div>
+      <p class="msg" id="msg" aria-live="polite"></p>
+    </div>
+    <p class="hint">Prices are made up for practice. 100 pesewas = 1 cedi.</p>
+  </div>
+
+  <!-- AD SLOT: BOTTOM BANNER (728x90), below the game. -->
+  <div class="ad-slot ad-bottom" id="ad-bottom" aria-label="Advertisement">Ad 728x90</div>
+
+  <article class="content">
+    <h2>How to Play</h2>
+    <p>You are the shopkeeper. A customer buys an item and pays with a larger note. Work out how much change they should get, then tap coins and notes to build that amount in the tray and press Give change. A correct answer on the first try earns ten points, and a correct answer after a mistake earns five. Each game serves eight customers.</p>
+    <h2>Math Skills Practiced</h2>
+    <p>Cedi Shop practises subtraction with real money, decimal notation, counting on from the price to the amount paid, and combining coin values to make a total. The Easy level uses whole cedis, Medium introduces 50 pesewas, and Hard uses any amount in tens of pesewas, which gives upper primary pupils a genuine decimal challenge.</p>
+    <h2>Tips for Parents and Teachers</h2>
+    <p>Encourage children to count up from the price, for example from GH₵6.50 to GH₵10 is 50 pesewas plus GH₵3. This is the same method real traders use. Try role play at home or in class with a pretend shop and real coins. The game links well to lessons on money, decimals and everyday problem solving, and it shows pupils why accurate arithmetic matters in daily life.</p>
+<h2>More free games</h2><div class="more"><a href="multiplication-game.html"><span class="tag">Grades 1-6</span> Multiplication Blaster<small>Shoot the asteroid with the right answer</small></a><a href="memory-match-game.html"><span class="tag">Grades 3-5</span> Times Table Memory Match<small>Pair each fact with its answer</small></a><a href="word-scramble-game.html"><span class="tag">Grades 1-6</span> Word Scramble<small>Rebuild the jumbled word</small></a><a href="africa-capitals-quiz.html"><span class="tag">Grades 3+</span> Africa Capitals Quiz<small>Learn the capital cities</small></a></div>
+  </article>
+</main>
+<footer>&copy; AstroMath. <a href="index.html" style="color:#6fd3ff">Back to all free math games</a></footer>
+<script src="js/common.js"></script>
+<script src="js/cedi.js"></script>
+</body>
+</html>
