@@ -9,6 +9,7 @@ const mode=document.body.dataset.mode;
 const levelSel=$('level'),startBtn=$('startBtn'),qEl=$('question'),opts=$('opts'),typeBox=$('typeBox'),typeIn=$('typeIn'),msg=$('msg'),timeEl=$('time'),bestEl=$('best');
 const STEPS=10;                       // correct answers needed to finish
 const NAMES=['You','Zippy','Turbo'],COLORS=['#b8f34a','#ff6fa8','#6fd3ff'];
+const IMGS=['lime','pink','sky'].map(c=>{const i=new Image();i.src='images/car-'+c+'.webp';return i});   // 3D-rendered car sprites
 const SPEED=[0.022,0.03,0.04];        // computer car speed per level (track fractions per second)
 let state='idle',prog=[0,0,0],done=[false,false,false],finished=0,t0=0,q=null,last=0,answered=false;
 
@@ -84,7 +85,7 @@ function update(dt){
 }
 
 /* ----- drawing ----- */
-const L=60,R=W-126;
+const L=60,CAR_W=84,R=W-72-CAR_W;   // front of the car meets the finish line at 100%
 function drawTrack(){
   ctx.fillStyle='#1b1747';ctx.fillRect(0,0,W,H);
   for(let i=0;i<3;i++){
@@ -94,15 +95,18 @@ function drawTrack(){
   ctx.fillStyle='#fff';ctx.fillRect(L-4,18,3,246);
   for(let r=0;r<12;r++)for(let c=0;c<2;c++){ctx.fillStyle=(r+c)%2?'#fff':'#14123a';ctx.fillRect(W-72+c*10,18+r*20.5,10,20.5)}
 }
-function drawCar(x,y,color,label){
-  ctx.fillStyle=color;ctx.fillRect(x,y+12,56,24);ctx.fillRect(x+14,y+2,28,14);
-  ctx.fillStyle='#14123a';ctx.beginPath();ctx.arc(x+12,y+38,8,0,7);ctx.arc(x+44,y+38,8,0,7);ctx.fill();
-  ctx.fillStyle='#14123a';ctx.fillRect(x+20,y+5,16,8);
+function drawCar(x,y,color,label,img){
+  if(img&&img.complete&&img.naturalWidth){
+    ctx.drawImage(img,x,y+10,CAR_W,Math.round(CAR_W*img.naturalHeight/img.naturalWidth));
+  }else{
+    ctx.fillStyle=color;ctx.fillRect(x,y+12,56,24);ctx.fillRect(x+14,y+2,28,14);
+    ctx.fillStyle='#14123a';ctx.beginPath();ctx.arc(x+12,y+38,8,0,7);ctx.arc(x+44,y+38,8,0,7);ctx.fill();
+  }
   ctx.fillStyle='#fff';ctx.font='bold 14px Trebuchet MS,Arial';ctx.textAlign='left';ctx.fillText(label,x,y+60);
 }
 function draw(){
   drawTrack();
-  for(let i=0;i<3;i++)drawCar(L+prog[i]*(R-L),30+i*88,COLORS[i],NAMES[i]);
+  for(let i=0;i<3;i++)drawCar(L+prog[i]*(R-L),30+i*88,COLORS[i],NAMES[i],IMGS[i]);
 }
 function drawCount(s){draw();ctx.fillStyle='rgba(13,11,46,.6)';ctx.fillRect(0,0,W,H);ctx.fillStyle='#ffc83d';ctx.font='bold 90px Trebuchet MS,Arial';ctx.textAlign='center';ctx.fillText(s,W/2,H/2+30)}
 function loop(ts){

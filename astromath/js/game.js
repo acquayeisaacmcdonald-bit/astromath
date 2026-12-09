@@ -1,6 +1,7 @@
 /* AstroMath: Multiplication Blaster - vanilla JS, no dependencies */
 (function(){
 'use strict';
+const shipImg=new Image();shipImg.src='images/ship.webp';   // 3D-rendered sprite, falls back to a drawn triangle
 const cv=document.getElementById('game'),ctx=cv.getContext('2d');
 const W=cv.width=800,H=cv.height=600;
 const $=id=>document.getElementById(id);
@@ -122,8 +123,13 @@ function draw(){
   ctx.fillStyle='#ff6fa8';lasers.forEach(l=>ctx.fillRect(l.x-2,l.y-12,4,18));
   bursts.forEach(b=>{ctx.fillStyle=b.c;ctx.fillRect(b.x,b.y,5,5)});
   /* spaceship */
-  ctx.fillStyle='#6fd3ff';ctx.beginPath();ctx.moveTo(ship.x,ship.y-24);ctx.lineTo(ship.x+22,ship.y+18);ctx.lineTo(ship.x-22,ship.y+18);ctx.closePath();ctx.fill();
-  ctx.fillStyle='#ffc83d';ctx.beginPath();ctx.arc(ship.x,ship.y,7,0,7);ctx.fill();
+  if(shipImg.complete&&shipImg.naturalWidth){
+    const w=64,h=Math.round(w*shipImg.naturalHeight/shipImg.naturalWidth);
+    ctx.drawImage(shipImg,ship.x-w/2,ship.y-h/2-6,w,h);
+  }else{
+    ctx.fillStyle='#6fd3ff';ctx.beginPath();ctx.moveTo(ship.x,ship.y-24);ctx.lineTo(ship.x+22,ship.y+18);ctx.lineTo(ship.x-22,ship.y+18);ctx.closePath();ctx.fill();
+    ctx.fillStyle='#ffc83d';ctx.beginPath();ctx.arc(ship.x,ship.y,7,0,7);ctx.fill();
+  }
 }
 function loop(ts){
   const dt=Math.min(.05,(ts-last)/1000||0);last=ts;

@@ -86,3 +86,6 @@ footer{background:var(--space);color:#cfcaf5;text-align:center;padding:20px;font
 .hole:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
 .section-title{margin-top:1.8em}
 .typebox[hidden]{display:none}
+
+/* mascot on the hub */
+.mascot{display:block;margin:0 auto 6px;width:min(140px,40vw);height:auto}
