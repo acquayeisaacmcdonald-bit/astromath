@@ -1,0 +1,100 @@
+/* AstroMath styles - responsive for Chromebooks, tablets, phones */
+:root{--ink:#14123a;--space:#0d0b2e;--lime:#b8f34a;--sun:#ffc83d;--pink:#ff6fa8;--sky:#6fd3ff;--paper:#f6f4ff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:#4a2fd1}
+header.site{background:var(--space);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+header.site strong{font-size:1.3rem;color:var(--sun)}
+header.site a{color:var(--sky);margin-left:16px;font-weight:bold;text-decoration:none}
+.hero{background:linear-gradient(160deg,#0d0b2e,#2b1a6b);color:#fff;text-align:center;padding:48px 20px}
+.hero h1{margin:0 0 10px;font-size:clamp(1.8rem,5vw,3rem);color:var(--sun)}
+.hero p{max-width:620px;margin:0 auto 20px;font-size:1.1rem}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:bold;font-size:1.1rem;padding:12px 26px;border:0;border-radius:30px;cursor:pointer;text-decoration:none}
+.btn:hover,.btn:focus{background:var(--sun)}
+.btn:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+main{max-width:900px;margin:0 auto;padding:24px 16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:3px solid var(--space);border-radius:18px;padding:16px}
+.card:nth-child(2){border-color:var(--pink)}.card:nth-child(3){border-color:var(--sky)}
+/* Ad slots: fixed height so ads never shift the layout */
+.ad-slot{margin:14px auto;background:#ebe8fa;border:1px dashed #9a94c9;display:flex;align-items:center;justify-content:center;color:#6b6699;font-size:.8rem;overflow:hidden}
+.ad-top{width:100%;max-width:728px;height:90px}
+.ad-bottom{width:100%;max-width:728px;height:90px}
+.game-wrap{max-width:820px;margin:0 auto}
+.controls{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+select{font-size:1rem;padding:8px 12px;border-radius:10px;border:2px solid var(--space)}
+#game{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#0d0b2e;border:4px solid var(--space);border-radius:16px;touch-action:none;cursor:crosshair}
+.hint{text-align:center;font-size:.9rem;margin:8px 0}
+.content{max-width:760px;margin:0 auto}
+.content h2{margin-top:1.6em}
+footer{background:var(--space);color:#cfcaf5;text-align:center;padding:20px;font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- Shared pieces for the extra games ---------- */
+.stats{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:8px 0;font-weight:bold}
+.panel{background:#fff;border:4px solid var(--space);border-radius:16px;padding:18px;min-height:340px}
+.panel .msg{min-height:1.6em;text-align:center;font-weight:bold;margin:10px 0 0}
+.btn.small{font-size:.95rem;padding:8px 18px}
+.btn.alt{background:var(--sky)}
+.actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.more{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:24px 0}
+.more a{display:block;background:#fff;border:3px solid var(--space);border-radius:14px;padding:12px;text-decoration:none;color:var(--ink);font-weight:bold}
+.more a small{display:block;font-weight:normal;color:#55507f}
+.more a:hover,.more a:focus-visible{border-color:var(--pink)}
+.tag{display:inline-block;background:var(--lime);border-radius:20px;padding:2px 10px;font-size:.8rem;font-weight:bold}
+/* memory */
+.memory-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.mcard{aspect-ratio:1/1;font-size:clamp(1.1rem,4vw,1.9rem);font-weight:bold;border:3px solid var(--space);border-radius:14px;background:var(--sky);color:var(--ink);cursor:pointer}
+.mcard.up{background:var(--sun)}
+.mcard.done{background:var(--lime);cursor:default}
+/* word scramble */
+.clue{text-align:center;font-size:1.15rem;margin:0 0 14px}
+.tiles{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.tile{width:52px;height:56px;font-size:1.6rem;font-weight:bold;border:3px solid var(--space);border-radius:12px;background:var(--sun);color:var(--ink);cursor:pointer}
+.tile:disabled{opacity:.25;cursor:default}
+.tile.slot{background:#fff}
+.tile.slot:disabled{opacity:1;background:#ebe8fa}
+/* cedi shop */
+.bill{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:14px}
+.bill div{background:#ebe8fa;border-radius:12px;padding:10px;text-align:center}
+.bill b{display:block;font-size:1.4rem}
+.tray{min-height:56px;border:3px dashed var(--space);border-radius:12px;padding:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{border:2px solid var(--space);border-radius:20px;background:var(--lime);padding:6px 12px;font-weight:bold;cursor:pointer}
+.keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px;margin:12px 0}
+.coin{padding:12px 4px;border:3px solid var(--space);border-radius:12px;background:var(--sun);font-weight:bold;font-size:1rem;cursor:pointer}
+.coin.note{background:var(--sky)}
+.total{text-align:center;font-size:1.2rem;margin:8px 0}
+/* quiz */
+.question{text-align:center;font-size:clamp(1.2rem,3.5vw,1.7rem);font-weight:bold;margin:8px 0 16px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.opt{padding:14px;border:3px solid var(--space);border-radius:12px;background:#fff;font-size:1.1rem;font-weight:bold;cursor:pointer}
+.opt:hover{background:var(--sky)}
+.opt.right{background:var(--lime)}
+.opt.wrong{background:var(--pink)}
+.mcard:focus-visible,.tile:focus-visible,.coin:focus-visible,.chip:focus-visible,.opt:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+@media (max-width:480px){.tile{width:42px;height:48px;font-size:1.3rem}.memory-grid{gap:6px}}
+
+/* ---------- Arcade and race games ---------- */
+#track{display:block;width:100%;height:auto;aspect-ratio:8/3;background:#1b1747;border:4px solid var(--space);border-radius:16px}
+.racepanel{min-height:170px;margin-top:10px}
+.typebox{display:flex;justify-content:center;margin-top:8px}
+.typebox input{font-size:1.4rem;padding:10px 14px;border:3px solid var(--space);border-radius:12px;width:min(320px,100%);text-align:center}
+.typebox input.bad{border-color:var(--pink);background:#fff0f6}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:460px;margin:0 auto}
+.hole{aspect-ratio:1/1;border-radius:50%;background:#7a4b2a;border:4px solid var(--space);color:#fff;font-size:clamp(1.3rem,5vw,2rem);font-weight:bold;cursor:pointer}
+.hole.mole{background:var(--sun);color:var(--ink)}
+.hole:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.section-title{margin-top:1.8em}
+.typebox[hidden]{display:none}
+
+/* mascot on the hub */
+.mascot{display:block;margin:0 auto 6px;width:min(140px,40vw);height:auto}
+
+/* ---------- 3D race view ---------- */
+.view-wrap{position:relative}
+#view3d{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#8fd6ff;border:4px solid var(--space);border-radius:16px}
+#view3d[hidden],#track[hidden]{display:none}
+.hud{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;padding:10px 14px;font-weight:bold;color:#fff;text-shadow:0 2px 4px rgba(0,0,0,.6);pointer-events:none;font-size:clamp(.9rem,3.2vw,1.3rem)}
+.hud[hidden],.count[hidden]{display:none}
+.hud #hudPos{font-size:clamp(1.6rem,6vw,2.6rem);color:var(--sun)}
+.count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(3rem,16vw,7rem);font-weight:bold;color:var(--sun);text-shadow:0 4px 10px rgba(0,0,0,.6);pointer-events:none}
